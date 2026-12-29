@@ -747,8 +747,13 @@ async def test_allowed_weight_sync_calls_forward_to_the_base_with_the_fence_arme
     try:
         await omni.start_weight_update("update-1")
         await omni.start_weight_update()
-        await omni.update_weights({"chunk": 0})
-        await omni.update_weights({"chunk": 1})
+        with pytest.raises(TypeError):
+            await omni.update_weights()
+        with pytest.raises(TypeError):
+            await omni.update_weights(request={}, update_info={})
+        assert not omni.duplex_weight_sync_state()["dirty"]
+        await omni.update_weights(request={"chunk": 0})
+        await omni.update_weights(update_info={"chunk": 1})
         await omni.finish_weight_update("weights-1")
         assert await omni.add_lora(_LORA) is True
         assert await omni.remove_lora(7) is True
