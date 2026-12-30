@@ -1,0 +1,3 @@
+{"kind": "start", "at": 1798552026.4621563, "device": "cpu", "version": "2.14.0+cu130", "threads": 5, "seed": 20261229}
+{"kind": "load", "at": 1798552033.730601, "mode": "direct", "cold": true, "rep": 0, "ms": 3299.127242, "bytes": 13705007200, "read_bytes": 13709852672, "pages": 3345950, "resident_before": 0, "resident_after": 3345950, "allocated_before": null, "extra_bytes": null, "tensors": 24}
+{"kind": "pass", "at": 1798552037.2684412, "peak_kib": 28194672}

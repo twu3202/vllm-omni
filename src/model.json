@@ -1,0 +1,16 @@
+{
+  "siblings": [
+    {
+      "rfilename": "model-00004-of-00041.safetensors",
+      "blobId": "e38f6c6fd3dd4009b9341be5d44c1270a4ef6e36",
+      "size": 26514411376,
+      "lfs": {
+        "sha256": "04f2eaf18f97c4c8f2812b36354095e8fa98287ef6e96fdb206c07747e128709",
+        "size": 26514411376,
+        "pointerSize": 136
+      }
+    }
+  ],
+  "sha": "b2622a9d6c127c66ca73d28a73fdd7050f9e171c",
+  "id": "sand-ai/MAGI-2"
+}

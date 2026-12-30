@@ -1,0 +1,19 @@
+{
+  "name": "model-00004-of-00041.safetensors",
+  "revision": "b2622a9d6c127c66ca73d28a73fdd7050f9e171c",
+  "layer": 2,
+  "experts": 4096,
+  "bf16_bytes": 26514411376,
+  "fp8_bytes": 13705007200,
+  "input_sha256": "04f2eaf18f97c4c8f2812b36354095e8fa98287ef6e96fdb206c07747e128709",
+  "fp8_sha256": "9b78a0110436c0c99cbc27ddee6b1ef4368cd33ddd07d6cdb0ed288f34bfee92",
+  "dense_bytes_verified": 20,
+  "fp8_hash": {
+    "block.layers.2.mlp.moe_mlp.W_down": "d0bc99afad52247283e18c541c45bc65fdc4b6b9480479ebcb389c83d78eeafc",
+    "block.layers.2.mlp.moe_mlp.W_down_scale": "73d5bc3356d13f894fc3b8f7fbbc37bdff840b532e4eaf06092dcb7aa8e6db58",
+    "block.layers.2.mlp.moe_mlp.W_gate_up": "7ec5e461dabb7f941fa1f71a4a1a99aeb4459f22d650751b42217a4511606b84",
+    "block.layers.2.mlp.moe_mlp.W_gate_up_scale": "27af056bd08f9eb0f93b3ec4ef1c94882e92c81113bef97035a1e898721a45f1"
+  },
+  "seconds": 93.15734726899245,
+  "peak_rss_kib": 885700
+}

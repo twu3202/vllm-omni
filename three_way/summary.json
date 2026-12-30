@@ -1,0 +1,153 @@
+{
+  "pairs": {
+    "paired0.safetensors": "c9d5ebd67d0eb0cc615a9eec3dc4751df31b3aadd2ecab479fc5f4969b72f5b9",
+    "paired2.safetensors": "c9d5ebd67d0eb0cc615a9eec3dc4751df31b3aadd2ecab479fc5f4969b72f5b9"
+  },
+  "cold": {
+    "online": {
+      "n": 3,
+      "min_s": 19.927951486,
+      "max_s": 19.998622951,
+      "median_s": 19.989235702000002,
+      "all_s": [
+        19.927951486,
+        19.989235702000002,
+        19.998622951
+      ],
+      "read_fraction": [
+        1.0000276577137468,
+        1.0000000054310088,
+        1.0000000054310088
+      ],
+      "initial_cached_fraction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "head_online": {
+      "n": 3,
+      "min_s": 19.99389775,
+      "max_s": 20.573024622000002,
+      "median_s": 20.437707969999998,
+      "all_s": [
+        19.99389775,
+        20.573024622000002,
+        20.437707969999998
+      ],
+      "read_fraction": [
+        1.0000000054310088,
+        1.0000000054310088,
+        1.0000000054310088
+      ],
+      "initial_cached_fraction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "direct": {
+      "n": 3,
+      "min_s": 10.419266091999999,
+      "max_s": 10.597296051999999,
+      "median_s": 10.541890030000001,
+      "all_s": [
+        10.541890030000001,
+        10.419266091999999,
+        10.597296051999999
+      ],
+      "read_fraction": [
+        1.000152416118395,
+        1.0000002918641298,
+        1.0000002918641298
+      ],
+      "initial_cached_fraction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_extra_bytes": 0
+    },
+    "reduction_percent": 47.26216556171158,
+    "speedup": 1.8961719051436547,
+    "reduction_vs_head_online_percent": 48.419411582384
+  },
+  "warm": {
+    "online": {
+      "n": 2,
+      "min_s": 3.7790837689999996,
+      "max_s": 3.799699354,
+      "median_s": 3.7893915614999996,
+      "all_s": [
+        3.7790837689999996,
+        3.799699354
+      ],
+      "read_fraction": [
+        0.0,
+        0.0
+      ],
+      "initial_cached_fraction": [
+        1.0,
+        1.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "head_online": {
+      "n": 2,
+      "min_s": 3.784025568,
+      "max_s": 3.784115992,
+      "median_s": 3.78407078,
+      "all_s": [
+        3.784115992,
+        3.784025568
+      ],
+      "read_fraction": [
+        0.0,
+        0.0
+      ],
+      "initial_cached_fraction": [
+        1.0,
+        1.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "direct": {
+      "n": 2,
+      "min_s": 1.950383585,
+      "max_s": 1.976680806,
+      "median_s": 1.9635321955,
+      "all_s": [
+        1.976680806,
+        1.950383585
+      ],
+      "read_fraction": [
+        0.0,
+        0.0
+      ],
+      "initial_cached_fraction": [
+        1.0,
+        1.0
+      ],
+      "max_extra_bytes": 0
+    },
+    "reduction_percent": 48.183444132578586,
+    "speedup": 1.9298851173331828,
+    "reduction_vs_head_online_percent": 48.11058487917607
+  },
+  "readback_sha256": "9b78a0110436c0c99cbc27ddee6b1ef4368cd33ddd07d6cdb0ed288f34bfee92",
+  "sampling": {
+    "exit_code": 0,
+    "elapsed_s": 270.501282696001,
+    "target_interval_s": 0.3,
+    "process_samples": 902,
+    "errors": 0,
+    "probe_seen": true,
+    "interference_observed": false,
+    "median_interval_s": 0.3001329340040684,
+    "max_interval_s": 0.30176023799867835,
+    "max_gap_including_edges_s": 0.30176023799867835,
+    "peak_device_mib": 40530
+  }
+}

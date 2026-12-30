@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "total_size": 26514408896
+  },
+  "weight_map": {
+    "block.layers.2.attention.k_norm.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.linear_g.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.pre_norm.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.q_norm.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.sinks": "model-00004-of-00041.safetensors",
+    "block.layers.2.mhc_attn.bias": "model-00004-of-00041.safetensors",
+    "block.layers.2.mhc_attn.proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mhc_mlp.bias": "model-00004-of-00041.safetensors",
+    "block.layers.2.mhc_mlp.proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.moe_mlp.router.expert_bias": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.moe_mlp.router.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.pre_norm.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.linear_proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.attention.linear_qkv.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.merge_linear.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.modality_down_proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.modality_gate_up_proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.moe_mlp.W_down": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.moe_mlp.W_gate_up": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.shared_down_proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.shared_gate_up_proj.weight": "model-00004-of-00041.safetensors",
+    "block.layers.2.mlp.split_linear.weight": "model-00004-of-00041.safetensors"
+  }
+}

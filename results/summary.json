@@ -1,0 +1,116 @@
+{
+  "pairs": {
+    "paired0.safetensors": "f86fd94440e9dfcbc4cf179b65ca1c461683ca335bba7f69b515a7f3bfb7e3b7",
+    "paired3.safetensors": "f86fd94440e9dfcbc4cf179b65ca1c461683ca335bba7f69b515a7f3bfb7e3b7"
+  },
+  "cold": {
+    "online": {
+      "n": 4,
+      "min_s": 19.739133685000002,
+      "max_s": 20.152043445,
+      "median_s": 19.9992816835,
+      "all_s": [
+        20.011135002,
+        19.987428365,
+        19.739133685000002,
+        20.152043445
+      ],
+      "read_fraction": [
+        1.0000000054310088,
+        1.0000001599130353,
+        1.0000000054310088,
+        1.0000000054310088
+      ],
+      "initial_cached_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "direct": {
+      "n": 4,
+      "min_s": 10.334842268000001,
+      "max_s": 10.414035281,
+      "median_s": 10.3797076345,
+      "all_s": [
+        10.414035281,
+        10.360070101,
+        10.399345168,
+        10.334842268000001
+      ],
+      "read_fraction": [
+        1.0000002918641298,
+        1.0000005907329987,
+        1.0000002918641298,
+        1.0000002918641298
+      ],
+      "initial_cached_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_extra_bytes": 0
+    },
+    "reduction_percent": 48.0995977817365,
+    "speedup": 1.926767341406277
+  },
+  "warm": {
+    "online": {
+      "n": 2,
+      "min_s": 3.64090066,
+      "max_s": 3.6459914159999998,
+      "median_s": 3.6434460379999996,
+      "all_s": [
+        3.64090066,
+        3.6459914159999998
+      ],
+      "read_fraction": [
+        0.0,
+        0.0
+      ],
+      "initial_cached_fraction": [
+        1.0,
+        1.0
+      ],
+      "max_extra_bytes": 167903232
+    },
+    "direct": {
+      "n": 2,
+      "min_s": 1.939174515,
+      "max_s": 1.946358391,
+      "median_s": 1.942766453,
+      "all_s": [
+        1.939174515,
+        1.946358391
+      ],
+      "read_fraction": [
+        0.0,
+        0.0
+      ],
+      "initial_cached_fraction": [
+        1.0,
+        1.0
+      ],
+      "max_extra_bytes": 0
+    },
+    "reduction_percent": 46.677776129039515,
+    "speedup": 1.8753906484095542
+  },
+  "readback_sha256": "9b78a0110436c0c99cbc27ddee6b1ef4368cd33ddd07d6cdb0ed288f34bfee92",
+  "sampling": {
+    "exit_code": 0,
+    "elapsed_s": 172.7787028770108,
+    "target_interval_s": 0.3,
+    "process_samples": 576,
+    "errors": 0,
+    "probe_seen": true,
+    "interference_observed": false,
+    "median_interval_s": 0.300133343989728,
+    "max_interval_s": 0.3019359180034371,
+    "max_gap_including_edges_s": 0.3019359180034371,
+    "peak_device_mib": 27462
+  }
+}

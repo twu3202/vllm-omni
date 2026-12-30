@@ -1,0 +1,119 @@
+{
+  "candidate": "e1d283d4d7a6c5bb2570dff600c8d12860378bbd",
+  "production_sources_unchanged_since": "1b928e9e7b10b646e62a5960c99281b3af34e545",
+  "hardware": "one RTX 6000 Ada",
+  "vllm": "0.36.0",
+  "torch": "2.14.0+cu130",
+  "cpu_tests": {
+    "passed": 255,
+    "exit_code": 0,
+    "files": [
+      "tests/diffusion/models/magi2/test_magi2_weights.py",
+      "tests/diffusion/models/magi2/test_magi2_w8a8.py",
+      "tests/diffusion/models/magi2/test_magi2_flashinfer.py",
+      "tests/diffusion/models/magi2/test_magi2_model.py",
+      "tests/diffusion/models/magi2/test_magi2_parallel.py",
+      "tests/diffusion/models/magi2/test_magi2_pipeline.py",
+      "tests/diffusion/models/magi2/test_magi2_resident.py",
+      "tests/diffusion/models/magi2/test_magi2_striped.py"
+    ],
+    "flags": [
+      "--noconftest",
+      "--disable-warnings",
+      "-p",
+      "no:cacheprovider",
+      "-q"
+    ]
+  },
+  "fault_injection": [
+    "PASS good iterator None",
+    "PASS good indexed None",
+    "PASS rotate scales iterator block.layers.1.mlp.moe_mlp.W_gate_up_scale",
+    "PASS rotate scales indexed block.layers.1.mlp.moe_mlp.W_gate_up_scale",
+    "PASS bad virtual scale iterator block.layers.1.mlp.moe_mlp.W_gate_up_scale",
+    "PASS bad virtual scale indexed block.layers.1.mlp.moe_mlp.W_gate_up_scale",
+    "PASS bad virtual weight iterator block.layers.1.mlp.moe_mlp.W_gate_up",
+    "PASS bad virtual weight indexed block.layers.1.mlp.moe_mlp.W_gate_up",
+    "PASS mask last real zero iterator DID NOT RAISE ValueError",
+    "PASS mask last real zero indexed DID NOT RAISE ValueError"
+  ],
+  "cuda_probe": {
+    "transport": "Gloo CPU activations",
+    "physical_gpus": 1,
+    "cuda_fp8_rank_local": true,
+    "rounds": 3,
+    "blocks": 2,
+    "ranks": [
+      {
+        "rank": 0,
+        "rank_rows": 5,
+        "head_start": 0,
+        "real_heads": 6,
+        "padded_heads": 0,
+        "pinned_host": true,
+        "restore_exact": true,
+        "outputs_sha256": [
+          "fa8ba08a179f6fa73054a3e192bff080b74863b0fb86b5899f83dcb0dc8605fe",
+          "b43d0ff4a664f56d7030dde9e1dffcada35a976c164e8e0ad1405909c1dc486a",
+          "c0bae9a43a9188df1e16518c568f70e43af9310955b61dd05a8492bb214c0c69",
+          "606337b29367bf6bde125d871df664b49c2804278c221c9970906322670cd5dc",
+          "31291a58aed80b990544ffe231d07561faa55c8e3e02f42150e021e64a948329",
+          "0e7e8ed71641720e9f57aeefdf69876a15e7957981204033945c5d4defd0ed91"
+        ]
+      },
+      {
+        "rank": 1,
+        "rank_rows": 7,
+        "head_start": 6,
+        "real_heads": 6,
+        "padded_heads": 0,
+        "pinned_host": true,
+        "restore_exact": true,
+        "outputs_sha256": [
+          "a771d23a935fceed5d33ddc78fc74fb2d5748f4f69adb0d0f96b074466152a45",
+          "708985dd528c08e826268f3d17ecdd94384f6d055c4b825daf5a19fe07919c4f",
+          "e3ca29ec81f8a7b797417d4424bd170e3c715b4584301b2317f605366619dadd",
+          "df756507e07cdeab88c60bd1d3a2c9fa89cb3d7d5e1fbece8d0d85400167db90",
+          "3c544207c33649df7e3664535e3d02a4fcef6bab704512f0a54f4dd420413e6e",
+          "dbf2938837934110ff5080a2dba472bbd4f14591f985a56aa41e222430e85caa"
+        ]
+      },
+      {
+        "rank": 2,
+        "rank_rows": 9,
+        "head_start": 12,
+        "real_heads": 4,
+        "padded_heads": 2,
+        "pinned_host": true,
+        "restore_exact": true,
+        "outputs_sha256": [
+          "12030299efdb95f3c73fd9bda68391baef5a9d555ca29b5eba1c38cc2ff3be78",
+          "2f727d007def569db683e3e50021194f03a2f9873bfd54877a0ce51cc3fcb02a",
+          "8db85e74536b29c73a39f27596f44bc224d14c39176ff5f7a1513fdac5f9f133",
+          "4dfe5ca04ac5f12f8f74f55e09048839776e49bed755078935e98dda87978516",
+          "ad7e64a57e3906b4fb72d4bcc176c09f01d5fde09ad44ace469ff7059371a684",
+          "57f1ca224945e331597b2e7e27547db98f9521fc45eff605d666eb1418b908f5"
+        ]
+      }
+    ]
+  },
+  "cuda_exit_code": 0,
+  "other_tests": "The CUDA round-trip at 1b928e9 is separate. Tests in this folder exercise an additional partial-rank case.",
+  "input_hashes": {
+    "tests/__init__.py": "9efed78ea3c2bf093f781bca11a2eb5b131cc046a73d9679e573d0759182d8bd",
+    "tests/e2e/accuracy/magi2/inputs/sample_enhanced_t2v.json": "55993cb36b39c4e06e44a211c9c55192ab2f3915cc351933f818cb521311b193",
+    "tests/diffusion/offloader/helpers.py": "729c73abba3b9a12911282d4bcd3cf8bfa148fbcbfdc2e2b7c86000e387fa687",
+    "tests/diffusion/models/magi2/test_magi2_weights.py": "ac17557fe058461aa1feb50e45a1bb02da45643cd945cde32f2d4a91f941ae84",
+    "tests/diffusion/models/magi2/test_magi2_w8a8.py": "c2b3d935a72a3981234203148b2ff7b8ea83feb50480b697dca8bd5cfdba738f",
+    "tests/diffusion/models/magi2/test_magi2_flashinfer.py": "4e1d6d934d7ce28c7037e4b90fbcdc334a70d31ea615210636c6a224150b861e",
+    "tests/diffusion/models/magi2/test_magi2_model.py": "07dd30b6c195ec70ee24ae479c14c762166d980f67258e4de67c73017465be09",
+    "tests/diffusion/models/magi2/test_magi2_parallel.py": "f2720e3f75ecec21b6626ada416dac83779c765cf280afc5ea4d8ee2f5ed84f9",
+    "tests/diffusion/models/magi2/test_magi2_pipeline.py": "b6bbb84caefa072645b00d72a6144f991a8865899a2695ea795aa56112fa8bc8",
+    "tests/diffusion/models/magi2/test_magi2_resident.py": "882eb05b0e1fba563a8c0b6e49b88deecc3d04d282a7cd92264a2960719a106c",
+    "tests/diffusion/models/magi2/test_magi2_striped.py": "bc1782b460fe234c1447bf2dc976700b806326b7a8df6566704d315e22ce4ae4",
+    "vllm_omni/diffusion/models/magi2/configuration.py": "f8d8796b7a319d25591b238f49c50a42c87fc1f9c368b99e29be3cc587850a16",
+    "vllm_omni/diffusion/models/magi2/weight_loading.py": "45205e0a607cc3de353d5b5ce03e1943480c1c58c3b066f181c4a39e14c41b44",
+    "vllm_omni/diffusion/models/magi2/modeling.py": "320b4f580fe53ea7f5844c94f4438440626227293f956e49227b6636820b9b5c",
+    "vllm_omni/diffusion/model_loader/checkpoint_adapters/direct_mmap.py": "d867e5a832bbe239cde39242fc71778d47d70ef6ffa3418cbd875a11ab41f3fd"
+  }
+}
