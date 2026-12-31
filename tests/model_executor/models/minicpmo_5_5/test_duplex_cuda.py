@@ -218,3 +218,25 @@ def test_vision_graph_captures_and_replays_with_cpu_merger_sizes():
             assert eager is not None
             for got, want in zip(actual, eager, strict=True):
                 torch.testing.assert_close(got, want, rtol=0, atol=0)
+
+
+@hardware_test(res={"cuda": "L4"}, num_cards=1)
+def test_listen_speak_host_copy_matches_cuda_full_head():
+    from vllm_omni.model_executor.models.minicpmo_5_5.duplex.projection import project_pair
+
+    sampler = UnitSampler(0, 1, 2, 3, (), frozenset())
+    options = DuplexOptions(ls_speak_threshold=0.3)
+    rng = torch.Generator(device="cuda").manual_seed(13382)
+    weight = torch.randn(256, 2048, generator=rng, device="cuda", dtype=torch.bfloat16)
+    for batch in (1, 2, 8):
+        hidden = weight[:2].repeat((batch + 1) // 2, 1)[:batch].clone()
+        result = project_pair(hidden, weight, 0, [0.3] * batch)
+        assert result is not None
+        pair, host = result
+        assert pair.is_cuda and host.device.type == "cpu"
+        ref = torch.nn.functional.linear(hidden, weight)[:, :2]
+        assert [sampler.binary_decision(row, options) for row in host] == [
+            sampler.binary_decision(row, options) for row in ref
+        ]
+        hidden[-1].zero_()
+        assert project_pair(hidden, weight, 0, [0.5] * batch) is None
